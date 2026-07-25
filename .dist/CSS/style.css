@@ -1,0 +1,192 @@
+/* ==========================================================================
+   For My Love Aygozel — Custom Styles
+   ========================================================================== */
+
+body {
+  font-family:
+    "Poppins",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+.font-display {
+  font-family: "Playfair Display", "Times New Roman", serif;
+}
+
+/* Reason cards start hidden, revealed via JS + IntersectionObserver */
+.reason-card {
+  opacity: 0;
+  transform: translateY(1rem);
+}
+
+/* ==========================================================================
+   Image modal with caption
+   ========================================================================== */
+
+.modal-image-wrap {
+  min-width: 0;
+}
+
+.modal-caption-wrap {
+  min-width: 0;
+}
+
+/* ==========================================================================
+   Keyframe Animations
+   ========================================================================== */
+
+@keyframes floatHeart {
+  0% {
+    transform: translateY(0) translateX(0) scale(1);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(-50vh) translateX(-10px) scale(1.1);
+  }
+  100% {
+    transform: translateY(-100vh) translateX(10px) scale(1.15);
+    opacity: 0;
+  }
+}
+
+@keyframes softFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes softFloatSlow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  60% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+/* ==========================================================================
+   Applied animations
+   ========================================================================== */
+
+#hero .glass-panel {
+  animation: softFloat 9s ease-in-out infinite;
+}
+
+.letter-panel {
+  animation: softFloatSlow 14s ease-in-out infinite;
+}
+
+#imageModal.is-opening {
+  animation: fadeIn 0.2s ease-out;
+}
+
+#imageModal.is-closing {
+  animation: fadeOut 0.18s ease-in;
+}
+
+.music-pulse.is-active {
+  opacity: 1;
+  animation: pulseRing 1.8s ease-out infinite;
+}
+
+.floating-heart {
+  position: absolute;
+  font-size: 0.65rem;
+  color: rgba(253, 164, 175, 0.8); /* rose-300/80 */
+}
+
+@media (min-width: 640px) {
+  .floating-heart {
+    font-size: 0.75rem;
+  }
+}
+
+/* Gallery cards - scroll reveal */
+#memories button[data-image] {
+  opacity: 0;
+  transform: translateY(28px) scale(0.94);
+}
+
+@keyframes galleryReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) scale(0.94) rotate(-2deg);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.01) rotate(0.5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+}
+
+.letter-panel {
+  opacity: 0;
+  transform: translateY(20px);
+}
+.letter-panel.is-visible {
+  animation:
+    fadeInUp 0.8s ease-out forwards,
+    softFloatSlow 14s ease-in-out 0.8s infinite;
+}

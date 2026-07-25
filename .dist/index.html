@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>For My Love Aygozel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A romantic single-page website dedicated to Aygozel."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-2M6V79H761"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-2M6V79H761");
+    </script>
+  </head>
+
+  <body
+    class="min-h-screen bg-gradient-to-b from-rose-100 via-rose-50 to-rose-100 text-rose-900 antialiased flex flex-col"
+  >
+    <div class="relative min-h-screen overflow-hidden">
+      <div class="pointer-events-none fixed inset-0 -z-10 opacity-60">
+        <div
+          class="absolute -left-10 top-10 h-40 w-40 rounded-full bg-rose-200 blur-3xl mix-blend-screen"
+        ></div>
+        <div
+          class="absolute right-0 top-40 h-56 w-56 rounded-full bg-pink-200 blur-3xl mix-blend-screen"
+        ></div>
+        <div
+          class="absolute left-1/2 bottom-0 h-64 w-64 -translate-x-1/2 rounded-full bg-rose-300 blur-3xl mix-blend-screen"
+        ></div>
+      </div>
+      <div
+        id="floating-hearts"
+        class="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
+      ></div>
+      <header class="fixed top-0 left-0 right-0 z-40">
+        <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <div class="mt-4 flex items-center justify-end gap-2">
+            <button
+              id="musicToggle"
+              class="relative inline-flex items-center gap-2 rounded-full border border-rose-200 bg-white/60 px-4 py-2 text-xs sm:text-sm text-rose-600 shadow-sm backdrop-blur-lg transition hover:bg-white/80"
+            >
+              <span
+                id="musicPulse"
+                class="music-pulse pointer-events-none absolute inline-flex h-2.5 w-2.5 rounded-full bg-rose-400 opacity-0"
+                style="left: 8px"
+              ></span>
+              <iconify-icon
+                icon="solar:music-note-2-linear"
+                style="stroke-width: 1.5"
+                class="h-4 w-4"
+              ></iconify-icon>
+              <span id="musicLabel">Play background music</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex flex-col">
+        <section id="hero" class="flex min-h-screen relative items-center">
+          <div
+            class="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-rose-100 via-rose-50/80 to-rose-100"
+          ></div>
+
+          <div
+            class="flex flex-col sm:px-6 lg:px-8 w-full max-w-5xl mr-auto ml-auto pt-24 pr-4 pb-16 pl-4 items-center"
+          >
+            <div class="text-center w-full relative">
+              <div
+                class="glass-panel sm:p-10 shadow-rose-200/60 transition bg-white/40 max-w-2xl border-rose-100/60 border rounded-3xl mr-auto ml-auto pt-6 pr-6 pb-6 pl-6 shadow-lg backdrop-blur-xl"
+              >
+                <p
+                  class="mb-2 text-xs sm:text-sm font-medium uppercase tracking-[0.2em] text-rose-400"
+                >
+                  A little universe just for you
+                </p>
+                <h1
+                  class="font-display mb-3 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-rose-900"
+                >
+                  For My Love
+                  <span class="whitespace-nowrap"
+                    >Aygozel
+                    <span class="align-middle text-rose-400">❤️</span></span
+                  >
+                </h1>
+                <p
+                  class="mx-auto mb-7 max-w-xl text-sm sm:text-base md:text-lg text-rose-700/90"
+                >
+                  You are my favorite chapter in life.
+                </p>
+
+                <button
+                  id="scrollMemories"
+                  class="group mx-auto inline-flex items-center justify-center rounded-full border border-rose-200 bg-rose-500/90 px-7 py-2.5 text-sm sm:text-base font-medium tracking-tight text-rose-50 shadow-lg shadow-rose-300/70 backdrop-blur-lg transition hover:-translate-y-0.5 hover:border-rose-100 hover:bg-rose-500 hover:shadow-xl hover:shadow-rose-300/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-300 focus-visible:ring-offset-2 focus-visible:ring-offset-rose-50"
+                >
+                  <span>See Our Memories</span>
+                  <span
+                    class="ml-2 inline-flex h-6 w-6 items-center justify-center rounded-full bg-rose-50/90 text-rose-500 shadow-sm transition group-hover:translate-x-0.5 group-hover:bg-white"
+                  >
+                    <iconify-icon
+                      icon="solar:heart-linear"
+                      style="stroke-width: 1.5"
+                      class="h-3.5 w-3.5"
+                    ></iconify-icon>
+                  </span>
+                </button>
+              </div>
+
+              <div
+                class="pointer-events-none absolute -right-6 -top-6 hidden h-20 w-20 rounded-full bg-gradient-to-br from-rose-100 via-rose-50 to-rose-200 opacity-80 blur-2xl sm:block"
+              ></div>
+            </div>
+          </div>
+        </section>
+        <section class="sm:py-18 md:py-20 pt-14 pb-14 relative" id="memories">
+          <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <div class="mb-10 text-center">
+              <h2
+                class="font-display text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-rose-900"
+              >
+                Our Little Gallery
+              </h2>
+              <p
+                class="mt-3 text-sm sm:text-base text-rose-700/90 max-w-xl mx-auto"
+              >
+                Just a few frames where time stood still, and it was only you
+                and me.
+              </p>
+            </div>
+
+            <div class="grid gap-4 sm:gap-6 md:grid-cols-2">
+              <!-- Image Card 1 -->
+              <button
+                data-image="./Images/doglan2.jpg"
+                data-caption="We weren't even talking much yet, but something quietly changed in me that day."
+                class="group relative overflow-hidden rounded-2xl border border-rose-100/70 bg-white/30 shadow-md shadow-rose-100/80 backdrop-blur-xl transition hover:-translate-y-1 hover:border-rose-200 hover:shadow-lg hover:shadow-rose-200/80"
+              >
+                <div class="aspect-[4/3] overflow-hidden relative">
+                  <div
+                    class="bg-gradient-to-br from-rose-200/30 via-rose-50/10 to-rose-300/30 mix-blend-soft-light absolute top-0 right-0 bottom-0 left-0"
+                  ></div>
+                  <img
+                    src="./Images/doglan1.jpg"
+                    alt="Memory 1 placeholder"
+                    class="transition duration-700 ease-out group-hover:scale-105 group-active:scale-100 w-full h-full object-cover bg-center"
+                  />
+                </div>
+                <div
+                  class="transition group-hover:opacity-100 opacity-0 absolute top-0 right-0 bottom-0 left-0"
+                >
+                  <div
+                    class="bg-gradient-to-t from-rose-900/60 via-rose-900/20 to-transparent absolute top-0 right-0 bottom-0 left-0"
+                  ></div>
+                  <div
+                    class="text-left pt-4 pr-4 pb-4 pl-4 absolute right-0 bottom-0 left-0"
+                  >
+                    <p
+                      class="uppercase text-xs text-rose-100 tracking-[0.18em]"
+                    >
+                      Memory I
+                    </p>
+                    <p class="text-sm font-medium text-rose-50 mt-1">
+                      The way you smiled when the world felt soft.
+                    </p>
+                  </div>
+                </div>
+              </button>
+
+              <!-- Image Card 2 -->
+              <button
+                data-image="./Images/yokary2.jpg"
+                data-caption="I thought the view would be the most beautiful thing that day. I was wrong—it was your smile. And somewhere between that view and your laughter, I finally told you how I felt."
+                class="group overflow-hidden shadow-rose-100/80 transition hover:-translate-y-1 hover:border-rose-200 hover:shadow-lg hover:shadow-rose-200/80 bg-white/30 border-rose-100/70 border rounded-2xl relative shadow-md backdrop-blur-xl"
+              >
+                <div class="aspect-[4/3] overflow-hidden relative">
+                  <div
+                    class="absolute inset-0 bg-gradient-to-br from-rose-100/40 via-rose-50/20 to-rose-200/40 mix-blend-soft-light"
+                  ></div>
+                  <img
+                    src="./Images/yokary1.jpg"
+                    alt="Memory 2 placeholder"
+                    class="transition duration-700 ease-out group-hover:scale-105 group-active:scale-100 w-full h-full object-cover bg-center"
+                  />
+                </div>
+                <div
+                  class="transition group-hover:opacity-100 opacity-0 absolute top-0 right-0 bottom-0 left-0"
+                >
+                  <div
+                    class="bg-gradient-to-t from-rose-900/60 via-rose-900/20 to-transparent absolute top-0 right-0 bottom-0 left-0"
+                  ></div>
+                  <div
+                    class="text-left pt-4 pr-4 pb-4 pl-4 absolute right-0 bottom-0 left-0"
+                  >
+                    <p
+                      class="uppercase text-xs text-rose-100 tracking-[0.18em]"
+                    >
+                      Memory II
+                    </p>
+                    <p class="text-sm font-medium text-rose-50 mt-1">
+                      Nothing had started between us yet… but my heart had
+                      already taken its first step.
+                    </p>
+                  </div>
+                </div>
+              </button>
+
+              <!-- Image Card 3 -->
+              <button
+                data-image="./Images/love2.jpg"
+                data-caption="Some days change your life forever. This was one of them—the day I finally told you how I felt, and the day our story truly began.."
+                class="group overflow-hidden shadow-rose-100/80 transition hover:-translate-y-1 hover:border-rose-200 hover:shadow-lg hover:shadow-rose-200/80 bg-white/30 border-rose-100/70 border rounded-2xl relative shadow-md backdrop-blur-xl"
+              >
+                <div class="aspect-[4/3] overflow-hidden relative">
+                  <div
+                    class="absolute inset-0 bg-gradient-to-br from-rose-200/30 via-rose-50/10 to-rose-300/40 mix-blend-soft-light"
+                  ></div>
+                  <img
+                    src="./Images/love1.jpg"
+                    alt="Memory 3 placeholder"
+                    class="transition duration-700 ease-out group-hover:scale-105 group-active:scale-100 w-full h-full object-cover bg-center"
+                  />
+                </div>
+                <div
+                  class="absolute inset-0 opacity-0 transition group-hover:opacity-100"
+                >
+                  <div
+                    class="bg-gradient-to-t from-rose-900/60 via-rose-900/20 to-transparent absolute top-0 right-0 bottom-0 left-0"
+                  ></div>
+                  <div class="absolute inset-x-0 bottom-0 p-4 text-left">
+                    <p
+                      class="text-xs uppercase tracking-[0.18em] text-rose-100"
+                    >
+                      Memory III
+                    </p>
+                    <p class="mt-1 text-sm font-medium text-rose-50">
+                      The quiet moments where our hearts spoke louder than
+                      words.
+                    </p>
+                  </div>
+                </div>
+              </button>
+
+              <!-- Image Card 4 -->
+              <button
+                data-image="./Images/you.PNG"
+                data-caption="Every road felt shorter and every step felt lighter, simply because you were beside me."
+                class="group relative overflow-hidden rounded-2xl border border-rose-100/70 bg-white/30 shadow-md shadow-rose-100/80 backdrop-blur-xl transition hover:-translate-y-1 hover:border-rose-200 hover:shadow-lg hover:shadow-rose-200/80"
+              >
+                <div class="relative aspect-[4/3] overflow-hidden">
+                  <div
+                    class="absolute inset-0 bg-gradient-to-br from-rose-100/30 via-rose-50/10 to-rose-200/40 mix-blend-soft-light"
+                  ></div>
+                  <img
+                    src="./Images/me.jpg"
+                    alt="Memory 4 placeholder"
+                    class="transition duration-700 ease-out group-hover:scale-105 group-active:scale-100 w-full h-full object-cover bg-center"
+                  />
+                </div>
+                <div
+                  class="absolute inset-0 opacity-0 transition group-hover:opacity-100"
+                >
+                  <div
+                    class="bg-gradient-to-t from-rose-900/60 via-rose-900/20 to-transparent absolute top-0 right-0 bottom-0 left-0"
+                  ></div>
+                  <div class="absolute inset-x-0 bottom-0 p-4 text-left">
+                    <p
+                      class="uppercase text-xs text-rose-100 tracking-[0.18em]"
+                    >
+                      Memory IV
+                    </p>
+                    <p class="mt-1 text-sm font-medium text-rose-50">
+                      Every step beside you felt like walking through a dream.
+                    </p>
+                  </div>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-rose-100/80 via-rose-100/30 to-transparent"
+          ></div>
+        </section>
+
+        <!-- Love Letter Section -->
+        <section class="relative py-16 sm:py-20 md:py-24">
+          <div
+            class="pointer-events-none -z-10 absolute top-0 right-0 bottom-0 left-0"
+          >
+            <div
+              class="absolute -top-10 left-10 h-32 w-32 rounded-full bg-rose-200/90 blur-3xl"
+            ></div>
+            <div
+              class="absolute top-20 right-6 h-40 w-40 rounded-full bg-pink-200/80 blur-3xl"
+            ></div>
+            <div
+              class="absolute bottom-10 left-1/2 h-32 w-32 -translate-x-1/2 rounded-full bg-rose-100/90 blur-3xl"
+            ></div>
+          </div>
+
+          <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+            <div
+              class="letter-panel relative mx-auto max-w-2xl rounded-3xl border border-rose-100/70 bg-white/40 p-6 sm:p-10 md:p-12 shadow-xl shadow-rose-200/80 backdrop-blur-2xl"
+            >
+              <div
+                class="absolute -left-5 top-8 hidden h-9 w-9 -rotate-6 rounded-full border border-rose-200/70 bg-rose-50/90 shadow-sm shadow-rose-100/80 sm:flex items-center justify-center"
+              >
+                <iconify-icon
+                  icon="solar:heart-linear"
+                  style="stroke-width: 1.5"
+                  class="h-4 w-4 text-rose-400"
+                ></iconify-icon>
+              </div>
+              <div
+                class="absolute -right-5 bottom-10 hidden h-9 w-9 rotate-6 rounded-full border border-rose-200/70 bg-rose-50/90 shadow-sm shadow-rose-100/80 sm:flex items-center justify-center"
+              >
+                <iconify-icon
+                  icon="solar:heart-linear"
+                  style="stroke-width: 1.5"
+                  class="h-4 w-4 text-rose-400"
+                ></iconify-icon>
+              </div>
+
+              <p
+                class="mb-3 text-xs uppercase tracking-[0.22em] text-rose-400/90 text-center"
+              >
+                A Letter For You
+              </p>
+
+              <p
+                id="loveLetter"
+                class="font-display text-base sm:text-lg md:text-xl leading-relaxed tracking-tight text-rose-900"
+              ></p>
+
+              <p class="mt-6 text-xs sm:text-sm text-rose-500/90 text-right">
+                Forever yours,
+                <span class="ml-1 font-medium tracking-tight text-rose-700"
+                  >"Красавчик" who loves you endlessly</span
+                >
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Reasons I Love You Section -->
+        <section class="relative py-16 sm:py-20 md:py-24">
+          <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <div class="mb-10 text-center">
+              <h2
+                class="font-display text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-rose-900"
+              >
+                Reasons I Love You
+              </h2>
+              <p
+                class="mt-3 text-sm sm:text-base text-rose-700/90 max-w-2xl mx-auto"
+              >
+                It would take a lifetime to list them all, but here are just a
+                few that my heart whispers every day.
+              </p>
+            </div>
+
+            <div class="grid gap-5 sm:gap-6 sm:grid-cols-2">
+              <div
+                class="reason-card rounded-2xl border border-rose-100/80 bg-white/50 p-5 sm:p-6 shadow-md shadow-rose-100/80 backdrop-blur-xl transition hover:-translate-y-1 hover:border-rose-200 hover:shadow-lg hover:shadow-rose-200/90"
+              >
+                <div
+                  class="mb-3 inline-flex h-9 w-9 items-center justify-center rounded-full bg-rose-100 text-rose-500 shadow-sm"
+                >
+                  <iconify-icon
+                    icon="solar:smile-circle-linear"
+                    style="stroke-width: 1.5"
+                    class="h-4 w-4"
+                  ></iconify-icon>
+                </div>
+                <h3
+                  class="font-display text-lg md:text-xl font-semibold tracking-tight text-rose-900"
+                >
+                  Your Smile
+                </h3>
+                <p class="mt-2 text-sm sm:text-base text-rose-700/90">
+                  It's the sunrise my days wait for, the soft light that makes
+                  everything feel possible.
+                </p>
+              </div>
+
+              <div
+                class="reason-card rounded-2xl border border-rose-100/80 bg-white/50 p-5 sm:p-6 shadow-md shadow-rose-100/80 backdrop-blur-xl transition hover:-translate-y-1 hover:border-rose-200 hover:shadow-lg hover:shadow-rose-200/90"
+              >
+                <div
+                  class="mb-3 inline-flex h-9 w-9 items-center justify-center rounded-full bg-rose-100 text-rose-500 shadow-sm"
+                >
+                  <iconify-icon
+                    icon="solar:hand-heart-linear"
+                    style="stroke-width: 1.5"
+                    class="h-4 w-4"
+                  ></iconify-icon>
+                </div>
+                <h3
+                  class="font-display text-lg md:text-xl font-semibold tracking-tight text-rose-900"
+                >
+                  Your Kindness
+                </h3>
+                <p class="mt-2 text-sm sm:text-base text-rose-700/90">
+                  The way your heart bends for others reminds me that love is
+                  gentle, and you are its purest form.
+                </p>
+              </div>
+
+              <div
+                class="reason-card rounded-2xl border border-rose-100/80 bg-white/50 p-5 sm:p-6 shadow-md shadow-rose-100/80 backdrop-blur-xl transition hover:-translate-y-1 hover:border-rose-200 hover:shadow-lg hover:shadow-rose-200/90"
+              >
+                <div
+                  class="mb-3 inline-flex h-9 w-9 items-center justify-center rounded-full bg-rose-100 text-rose-500 shadow-sm"
+                >
+                  <iconify-icon
+                    icon="solar:microphone-2-linear"
+                    style="stroke-width: 1.5"
+                    class="h-4 w-4"
+                  ></iconify-icon>
+                </div>
+                <h3
+                  class="font-display text-lg md:text-xl font-semibold tracking-tight text-rose-900"
+                >
+                  Your Voice
+                </h3>
+                <p class="mt-2 text-sm sm:text-base text-rose-700/90">
+                  Every word you say feels like a song my heart already knows by
+                  heart.
+                </p>
+              </div>
+
+              <div
+                class="reason-card rounded-2xl border border-rose-100/80 bg-white/50 p-5 sm:p-6 shadow-md shadow-rose-100/80 backdrop-blur-xl transition hover:-translate-y-1 hover:border-rose-200 hover:shadow-lg hover:shadow-rose-200/90"
+              >
+                <div
+                  class="mb-3 inline-flex h-9 w-9 items-center justify-center rounded-full bg-rose-100 text-rose-500 shadow-sm"
+                >
+                  <iconify-icon
+                    icon="solar:heart-pulse-2-linear"
+                    style="stroke-width: 1.5"
+                    class="h-4 w-4"
+                  ></iconify-icon>
+                </div>
+                <h3
+                  class="font-display text-lg md:text-xl font-semibold tracking-tight text-rose-900"
+                >
+                  Your Presence
+                </h3>
+                <p class="mt-2 text-sm sm:text-base text-rose-700/90">
+                  With you, even the silence feels full — like my soul has
+                  finally found its home.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="relative mt-auto bg-rose-900/95 text-rose-100">
+        <div
+          id="footer-hearts"
+          class="pointer-events-none absolute inset-0 overflow-hidden opacity-60"
+        ></div>
+
+        <div class="mx-auto max-w-5xl px-4 py-6 sm:px-6 sm:py-7 lg:px-8">
+          <div
+            class="flex flex-col items-center justify-between gap-3 sm:flex-row"
+          >
+            <p
+              class="text-xs sm:text-sm text-rose-100/80 text-center sm:text-left"
+            >
+              Made with <span class="text-rose-300">❤️</span> by someone who
+              loves you endlessly.
+            </p>
+            <p
+              class="text-[0.7rem] sm:text-xs text-rose-300/80 tracking-[0.18em] uppercase text-center sm:text-right"
+            >
+              For Aygozel — now and always
+            </p>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Image Modal -->
+      <div
+        id="imageModal"
+        class="fixed inset-0 z-50 hidden items-center justify-center bg-rose-950/60 backdrop-blur-md px-4"
+      >
+        <div class="absolute inset-0" id="modalBackdrop"></div>
+        <div
+          class="relative mx-4 w-full max-w-3xl rounded-3xl border border-rose-200/60 bg-white/90 p-3 sm:p-5 shadow-2xl shadow-rose-900/60"
+        >
+          <button
+            id="closeModal"
+            class="absolute -right-2 -top-2 inline-flex h-8 w-8 items-center justify-center rounded-full border border-rose-100 bg-white text-rose-500 shadow-sm transition hover:bg-rose-50 hover:text-rose-600 z-10"
+          >
+            <span class="sr-only">Close</span>
+            <iconify-icon
+              icon="solar:close-circle-linear"
+              style="stroke-width: 1.5"
+              class="h-4 w-4"
+            ></iconify-icon>
+          </button>
+
+          <div
+            class="flex flex-col sm:flex-row gap-4 sm:gap-6 items-center sm:items-stretch"
+          >
+            <div
+              class="modal-image-wrap w-full sm:w-1/2 overflow-hidden rounded-2xl bg-rose-100/40"
+            >
+              <img
+                id="modalImage"
+                src=""
+                alt="Memory enlarged"
+                class="max-h-[60vh] sm:max-h-[70vh] w-full h-full object-contain"
+              />
+            </div>
+            <div
+              class="modal-caption-wrap w-full sm:w-1/2 flex items-center justify-center sm:justify-start py-2 sm:py-4"
+            >
+              <p
+                id="modalCaption"
+                class="font-display text-base sm:text-lg md:text-xl leading-relaxed tracking-tight text-rose-800 text-center sm:text-left italic"
+              ></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Background Music -->
+      <audio id="bgMusic" loop src="../Musics/music.m4a"></audio>
+    </div>
+
+    <!-- Custom script -->
+    <script src="./JS/script.js"></script>
+  </body>
+</html>
