@@ -6,7 +6,47 @@ document.addEventListener("DOMContentLoaded", () => {
   initImageModal();
   initReasonCardsReveal();
   initMusicToggle();
+  initSeeMoreMemories();
 });
+
+function initSeeMoreMemories() {
+  const wrap = document.getElementById("seeMoreWrap");
+  const btn = document.getElementById("seeMoreBtn");
+  const label = document.getElementById("seeMoreLabel");
+  const extras = document.querySelectorAll("#memoriesGrid .extra-memory");
+
+  if (!wrap || !btn) return;
+
+  // Eger goşmaça surat ýoksa, düwmäni gizle
+  if (!extras.length) {
+    wrap.classList.add("hidden");
+    return;
+  }
+
+  let isExpanded = false;
+
+  btn.addEventListener("click", () => {
+    if (!isExpanded) {
+      extras.forEach((card, index) => {
+        card.classList.remove("hidden");
+        card.style.animation = "none";
+        // reflow, animasiýanyň gaýtadan işlemegi üçin
+        void card.offsetWidth;
+        setTimeout(() => {
+          card.style.animation =
+            "galleryReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards";
+        }, index * 150);
+      });
+      isExpanded = true;
+      label.textContent = "Hide These Sweet Memories";
+    } else {
+      extras.forEach((card) => card.classList.add("hidden"));
+      isExpanded = false;
+      label.textContent = "See Another Lovely Memories";
+      wrap.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  });
+}
 
 function initSmoothScroll() {
   const scrollBtn = document.getElementById("scrollMemories");

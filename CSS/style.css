@@ -190,3 +190,8 @@ body {
     fadeInUp 0.8s ease-out forwards,
     softFloatSlow 14s ease-in-out 0.8s infinite;
 }
+
+.extra-memory {
+  opacity: 0;
+  transform: translateY(28px) scale(0.94);
+}

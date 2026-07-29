@@ -143,7 +143,7 @@
               </p>
             </div>
 
-            <div class="grid gap-4 sm:gap-6 md:grid-cols-2">
+            <div class="grid gap-4 sm:gap-6 md:grid-cols-2" id="memoriesGrid">
               <!-- Image Card 1 -->
               <button
                 data-image="./Images/doglan2.jpg"
@@ -288,6 +288,54 @@
                     </p>
                   </div>
                 </div>
+              </button>
+
+              <!-- Image Card 5 -->
+              <button
+                data-image="./Images/sushi1.jpg"
+                data-caption="Before you, sushi was just food I didn’t like. But one evening you brought me to a rooftop with the most beautiful view, and we ate sushi together, looking out over the city. I don’t know what tasted better — the sushi or that moment. Now sushi reminds me of you."
+                class="extra-memory hidden group relative overflow-hidden rounded-2xl border border-rose-100/70 bg-white/30 shadow-md shadow-rose-100/80 backdrop-blur-xl transition hover:-translate-y-1 hover:border-rose-200 hover:shadow-lg hover:shadow-rose-200/80"
+              >
+                >
+                <div class="relative aspect-[4/3] overflow-hidden">
+                  <div
+                    class="absolute inset-0 bg-gradient-to-br from-rose-100/30 via-rose-50/10 to-rose-200/40 mix-blend-soft-light"
+                  ></div>
+                  <img
+                    src="./Images/sushi2.jpg"
+                    alt="Memory 5 placeholder"
+                    class="transition duration-700 ease-out group-hover:scale-105 group-active:scale-100 w-full h-full object-cover bg-center"
+                  />
+                </div>
+                <div
+                  class="absolute inset-0 opacity-0 transition group-hover:opacity-100"
+                >
+                  <div
+                    class="bg-gradient-to-t from-rose-900/60 via-rose-900/20 to-transparent absolute top-0 right-0 bottom-0 left-0"
+                  ></div>
+                  <div class="absolute inset-x-0 bottom-0 p-4 text-left">
+                    <p
+                      class="uppercase text-xs text-rose-100 tracking-[0.18em]"
+                    >
+                      Memory V
+                    </p>
+                    <p class="mt-1 text-sm font-medium text-rose-50">
+                      When I loved sushi, I realized it was because of you.
+                    </p>
+                  </div>
+                </div>
+              </button>
+            </div>
+            <div id="seeMoreWrap" class="mt-8 flex justify-center">
+              <button
+                id="seeMoreBtn"
+                class="group inline-flex items-center gap-2 rounded-full border border-rose-200 bg-white/50 px-6 py-2.5 text-sm sm:text-base font-medium text-rose-600 shadow-sm backdrop-blur-lg transition hover:-translate-y-0.5 hover:bg-white/80 hover:shadow-md"
+              >
+                <iconify-icon
+                  icon="solar:heart-linear"
+                  class="h-4 w-4"
+                ></iconify-icon>
+                <span id="seeMoreLabel">See Another Lovely Memories</span>
               </button>
             </div>
           </div>
@@ -485,8 +533,8 @@
             <p
               class="text-xs sm:text-sm text-rose-100/80 text-center sm:text-left"
             >
-              Made with <span class="text-rose-300">❤️</span> by Mammet Annayev who
-              loves you endlessly.
+              Made with <span class="text-rose-300">❤️</span> by Mammet Annayev
+              who loves you endlessly.
             </p>
             <p
               class="text-[0.7rem] sm:text-xs text-rose-300/80 tracking-[0.18em] uppercase text-center sm:text-right"
